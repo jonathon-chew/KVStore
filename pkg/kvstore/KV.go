@@ -10,6 +10,7 @@ import (
 type Store interface {
 	Add(key string, value any) error
 	Get(key string) (any, bool)
+	Exists(key string) bool
 	Remove(key string) error
 	Update(key string, value any) error
 }
